@@ -190,7 +190,7 @@ function App() {
     const fetchVisitors = async () => {
 
         const response =
-            await fetch("http://localhost:5000/visitors");
+            await fetch("https://apartment-visitor-management-system-lab07.onrender.com/visitors");
 
         const data = await response.json();
 
@@ -202,7 +202,7 @@ function App() {
 
         let isMounted = true;
 
-        fetch("http://localhost:5000/visitors")
+        fetch("https://apartment-visitor-management-system-lab07.onrender.com/visitors")
             .then((response) => response.json())
             .then((data) => {
 
@@ -254,7 +254,7 @@ function App() {
         if (editingId) {
 
             await fetch(
-                `http://localhost:5000/visitors/${editingId}`,
+                `https://apartment-visitor-management-system-lab07.onrender.com/visitors/${editingId}`,
                 {
                     method: "PUT",
                     headers: {
@@ -269,7 +269,7 @@ function App() {
         } else {
 
             await fetch(
-                "http://localhost:5000/visitors",
+                "https://apartment-visitor-management-system-lab07.onrender.com/visitors",
                 {
                     method: "POST",
                     headers: {
@@ -298,7 +298,7 @@ function App() {
         }
 
         await fetch(
-            `http://localhost:5000/visitors/${id}`,
+            `https://apartment-visitor-management-system-lab07.onrender.com/visitors/${id}`,
             {
                 method: "DELETE"
             }
